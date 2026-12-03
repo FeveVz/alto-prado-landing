@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alto Prado Condominium</title>
+<meta name="description" content="Lotes residenciales de 450 a 653 m² en Alto Prado Condominium, Residencial La Angostura, Ica. US$300 por m².">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sereno, aspiracional, directo; vende vista, altura y papeles claros
+   IDEA: el folleto de una lotización que se recorre desde el dron
+   PICTURE: foto aérea a sangre en el hero + plano de la Mz. H con lotes marcados
+   COLOUR and TYPE: arena #efe7da, tinta #1f1d1a, cielo profundo #24506e, verde WhatsApp solo en el botón; Outfit + Inter
+   LAYOUT: hero a pantalla completa, bandas a todo lo ancho, contenido a 1180px */
+:root{color-scheme:light dark;--bg:light-dark(#f7f3ec,#141311);--sand:light-dark(#efe7da,#1f1d1a);--ink:light-dark(#1f1d1a,#f2ede4);--mute:light-dark(#625b51,#b4ab9e);--sky:light-dark(#24506e,#8cc0e0);--line:light-dark(#ddd3c3,#35312b);--card:light-dark(#fff,#1b1a17);--wa:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,42px);font-weight:600}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;max-width:62ch;margin:12px 0 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.wa{background:var(--wa);color:#fff}.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+.logo{font:700 19px Outfit,sans-serif;letter-spacing:.01em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo small{display:block;font:500 11px Inter;color:var(--mute)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-size:15px}
+nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio">Alto Prado<small>Condominium · La Angostura, Ica</small></a>
+  <ul><li><a href="#lotes">Lotes y precios</a></li><li><a href="#galeria">Galería</a></li><li><a href="#ubicacion">Ubicación</a></li><li><a href="#papeles">Documentación</a></li><li><a href="#preguntas">Preguntas</a></li></ul>
+  <a class="btn wa js-wa" href="#contacto">Escríbenos</a>
+</div></nav>
+
+<style>
+.hero{position:relative;min-height:min(92vh,820px);display:flex;align-items:flex-end;color:#fff;background:#3a3329 url(vid/hero.jpg) center/cover;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(15,14,12,.35) 0%,rgba(15,14,12,0) 28%,rgba(15,14,12,.05) 45%,rgba(15,14,12,.82))}
+.hero .wrap{z-index:2}
+.hero .wrap{position:relative;width:100%;padding:0 max(5vw,16px) clamp(36px,6vw,72px);max-width:1180px}
+.hero h1{font-size:clamp(38px,6.4vw,72px);font-weight:700;max-width:13ch}
+.hero p{font-size:clamp(17px,2vw,20px);max-width:44ch;margin:16px 0 26px;color:#f1ece4}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px}
+.price{display:inline-block;margin-bottom:18px;padding:8px 14px;border-radius:10px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);font-weight:600}
+.price b{font:700 22px Outfit}
+.sign{position:absolute;right:max(5vw,16px);bottom:clamp(110px,12vw,150px);z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-size:12px;color:#e8e2d8;text-decoration:none;opacity:.9}
+.sign img{width:130px;height:auto}
+@media(max-width:860px){.sign{top:18px;bottom:auto}.sign img{width:100px}}
+</style>
+<header class="hero" id="inicio"><video id="herov" muted loop playsinline preload="metadata" poster="vid/hero.jpg" aria-hidden="true"></video><div class="wrap">
+  <span class="price">Desde <b>US$ 135,009</b> · US$ 300 por m²</span>
+  <h1>Tu lote en lo alto de La Angostura</h1>
+  <p>Lotes residenciales de 450 a 653 m² en Alto Prado Condominium, con vista abierta sobre Ica, vías asfaltadas y postes de red eléctrica ya instalados.</p>
+  <div class="row"><a class="btn wa js-wa" href="#contacto">Agenda tu visita por WhatsApp</a><a class="btn ghost" href="#lotes">Ver lotes disponibles</a></div>
+</div><a class="sign" href="https://suggestion.pe" rel="noopener">Comercializa<img src="img/sugg-w.png" alt="Suggestion" width="600" height="101"></a></header>
+
+<style>
+.facts{background:var(--sky);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding:26px max(5vw,16px)}
+.facts b{display:block;font:600 clamp(22px,2.6vw,30px) Outfit;white-space:nowrap}
+.facts span{font-size:14px;opacity:.85}
+@media(max-width:700px){.facts .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="facts" aria-label="Datos clave"><div class="wrap">
+  <div><b>4 lotes</b><span>disponibles en la Mz. H</span></div>
+  <div><b>450–653 m²</b><span>área por lote</span></div>
+  <div><b>US$ 300/m²</b><span>precio de lista</span></div>
+  <div><b>Partida propia</b><span>cada lote inscrito en SUNARP</span></div>
+</div></section>
+
+<style>
+.why .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.why article{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.why img,.why video{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#cfc4b2}
+.why div{padding:18px 20px 22px}.why h3{font-size:21px;font-weight:600;margin-bottom:6px}.why p{margin:0;color:var(--mute)}
+@media(max-width:860px){.why .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band why"><div class="wrap">
+  <h2>Por qué Alto Prado</h2>
+  <p class="lead">Estás sobre el nivel de La Angostura, la zona residencial más consolidada de Ica. Construyes con vista, en una calle que ya tiene pista y red eléctrica.</p>
+  <div class="grid">
+    <article><video class="lazyv" data-src="vid/vista.mp4" poster="vid/vista.jpg" muted loop playsinline preload="none" aria-label="Toma de dron: vista desde Alto Prado hacia La Angostura y el Cerro Saraja"></video><div><h3>Vista que no se tapa</h3><p>Desde la loma se domina La Angostura, la campiña y las dunas de Ica.</p></div></article>
+    <article><video class="lazyv" data-src="vid/calles.mp4" poster="vid/calles.jpg" muted loop playsinline preload="none" aria-label="Toma de dron: vías asfaltadas y postes dentro del condominio"></video><div><h3>Calles listas</h3><p>Vías asfaltadas, postes de red eléctrica y arborización en curso dentro del condominio.</p></div></article>
+    <article><video class="lazyv" data-src="vid/barrio.mp4" poster="vid/barrio.jpg" muted loop playsinline preload="none" aria-label="Toma de dron: Alto Prado junto a las casas de La Angostura"></video><div><h3>Vecindario hecho</h3><p>Colinda con casas de La Angostura ya habitadas: colegios, servicios y comercio de la zona a la mano.</p></div></article>
+  </div>
+</div></section>
+
+<style>
+.lots{background:var(--sand)}
+.lots .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:34px;align-items:start}
+.plan{position:relative;background:#fff;border-radius:16px;border:1px solid var(--line);overflow:hidden}
+.plan img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);min-width:54px;min-height:44px;padding:0 10px;border-radius:999px;border:2px solid #fff;background:var(--sky);color:#fff;font:700 14px Outfit;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.pin[aria-pressed=true]{background:var(--wa)}
+.plan figcaption{position:absolute;left:12px;bottom:10px;font-size:13px;color:#4a443c;background:rgba(255,255,255,.9);padding:4px 10px;border-radius:8px}
+.cards{display:grid;gap:12px}
+.lot{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 16px;align-items:center;padding:16px 18px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.lot[aria-pressed=true]{border-color:var(--wa);box-shadow:0 0 0 3px color-mix(in srgb,var(--wa) 22%,transparent)}
+.lot .id{font:700 22px Outfit;color:var(--sky);grid-row:span 2}
+.lot .m2{font-weight:600}.lot .note{font-size:13px;color:var(--mute)}
+.lot .usd{font:600 20px Outfit;text-align:right;white-space:nowrap;grid-row:span 2}
+.sel{margin-top:6px;padding:18px;border-radius:14px;background:var(--ink);color:var(--bg)}
+.sel p{margin:0 0 12px}.sel b{font-family:Outfit}
+@media(max-width:860px){.lots .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lots" id="lotes"><div class="wrap">
+  <h2>Lotes disponibles y precios</h2>
+  <p class="lead">Toca un lote en el plano o en la lista para ver su precio y separarlo para visita. Precio de lista: US$ 300 por m².</p>
+  <div class="grid">
+    <figure class="plan" id="plan" style="margin:0"><img src="img/plano.png" alt="Plano de la Manzana H de Alto Prado con 18 lotes" width="1394" height="1600"><figcaption>Manzana H · 18 lotes · los marcados están a la venta</figcaption></figure>
+    <div><div class="cards" id="cards"></div><div class="sel" id="sel"></div></div>
+  </div>
+</div></section>
+
+<style>
+.film{position:relative;min-height:min(78vh,680px);display:flex;align-items:center;color:#fff;background:#2b2620 url(vid/postes.jpg) center/cover;overflow:hidden}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,14,12,.72),rgba(15,14,12,.15) 65%)}
+.film .wrap{position:relative;z-index:2;width:100%;padding:0 max(5vw,16px)}
+.film h2{font-size:clamp(32px,5vw,56px);max-width:12ch}
+.film p{max-width:40ch;font-size:18px;color:#efe9df;margin:14px 0 24px}
+</style>
+<section class="film" aria-label="La vista desde tu lote"><video class="lazyv" data-src="vid/postes.mp4" poster="vid/postes.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><div class="wrap">
+  <h2>Así se ve Ica desde tu terraza</h2>
+  <p>Al frente, el Cerro Saraja y las dunas. Debajo, el verde de La Angostura. Una vista que en Ica pocos lotes residenciales pueden ofrecer.</p>
+  <a class="btn wa js-wa" href="#contacto">Quiero verla en persona</a>
+</div></section>
+
+<style>
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-top:30px;scrollbar-width:thin}
+.gal img{flex:0 0 min(82%,760px);aspect-ratio:16/9;object-fit:cover;border-radius:14px;scroll-snap-align:start}
+.galnav{display:flex;gap:10px;margin-top:14px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+</style>
+<section class="band" id="galeria"><div class="wrap">
+  <h2>Recorre el terreno</h2>
+  <p class="lead">Tomas con dron del condominio, sus vías y la vista desde los lotes.</p>
+  <div class="gal" id="gal" tabindex="0" aria-label="Galería de fotos"></div>
+  <div class="galnav"><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Foto siguiente">→</button></div>
+</div></section>
+
+<style>
+.loc{background:var(--sand)}
+.loc .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.loc img{width:100%;border-radius:16px;aspect-ratio:4/3;object-fit:cover}
+.loc ul{padding-left:20px;margin:18px 0 24px}.loc li{margin:6px 0}
+@media(max-width:860px){.loc .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band loc" id="ubicacion"><div class="wrap grid">
+  <div>
+    <h2>Residencial La Angostura, Ica</h2>
+    <p class="lead">Alto Prado está en la parte alta de La Angostura, al lado de las casas ya construidas de la residencial.</p>
+    <ul><li>Acceso por vía asfaltada hasta el lote.</li><li>Zona residencial consolidada, con vecinos ya habitando.</li><li>Te recogemos o te esperamos en el condominio para la visita.</li></ul>
+    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Residencial+La+Angostura+Ica+Peru" rel="noopener">Abrir en Google Maps</a>
+  </div>
+  <img src="img/f1.jpg" alt="Vista aérea de Alto Prado sobre la residencial La Angostura" loading="lazy">
+</div></section>
+
+<style>
+.docs .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:30px}
+.docs article{padding:22px;border-top:3px solid var(--sky);background:var(--card);border-radius:0 0 14px 14px}
+.docs h3{font-size:19px;font-weight:600;margin-bottom:6px}.docs p{margin:0;color:var(--mute)}
+@media(max-width:860px){.docs .grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band docs" id="papeles"><div class="wrap">
+  <h2>Compra con los papeles a la vista</h2>
+  <p class="lead">Antes de separar, te mostramos todo lo que necesitas para decidir con tu abogado o tu banco.</p>
+  <div class="grid">
+    <article><h3>Partida independiente</h3><p>Cada lote tiene su propia partida registral en SUNARP, Zona Registral XI – Ica, con su área y linderos.</p></article>
+    <article><h3>Copia literal actualizada</h3><p>Te enviamos la copia literal vigente del lote que te interesa para que verifiques titularidad y cargas.</p></article>
+    <article><h3>Plano y medidas</h3><p>Plano de la Mz. H con medidas de cada lote, y visita guiada al terreno para que lo pises antes de decidir.</p></article>
+  </div>
+</div></section>
+
+<style>
+.contact{--bg:#f7f3ec;--ink:#1f1d1a;background:#1f1d1a;color:#f7f3ec}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.contact .lead{color:color-mix(in srgb,var(--bg) 75%,transparent)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select{min-height:48px;padding:0 14px;border-radius:10px;border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);background:color-mix(in srgb,var(--bg) 8%,transparent);color:inherit;font:16px Inter,sans-serif}
+select option{color:#1f1d1a}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.phone{margin-top:22px;font-size:15px}.phone b{font:600 22px Outfit;display:block}
+@media(max-width:860px){.contact .grid,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contacto"><div class="wrap grid">
+  <div>
+    <h2>Agenda tu visita a Alto Prado</h2>
+    <p class="lead">Déjanos tus datos y abrimos WhatsApp con tu consulta lista. Te respondemos con precio final, forma de pago y horario de visita.</p>
+    <p class="phone">Te atiende el equipo de Suggestion<b id="numtxt"></b></p>
+    <img src="img/sugg-w.png" alt="Suggestion" width="600" height="101" style="width:150px;height:auto;margin-top:18px;opacity:.9">
+  </div>
+  <form id="form" novalidate>
+    <label>Nombre<input id="fn" autocomplete="name" placeholder="Tu nombre"></label>
+    <div class="two">
+      <label>Lote de interés<select id="flot"></select></label>
+      <label>Forma de pago<select id="fpay"><option>Por definir</option><option>Al contado</option><option>Crédito bancario</option></select></label>
+    </div>
+    <label>¿Cuándo te gustaría visitar?<select id="fwhen"><option>Esta semana</option><option>Este fin de semana</option><option>La próxima semana</option><option>Solo quiero información</option></select></label>
+    <a class="btn wa" id="send" href="#" rel="noopener" style="justify-content:center">Enviar por WhatsApp</a>
+  </form>
+</div></section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font:600 18px Outfit;list-style-position:outside}
+.faq p{margin:10px 0 0;color:var(--mute);max-width:70ch}
+</style>
+<section class="band faq" id="preguntas"><div class="wrap" style="max-width:860px">
+  <h2>Preguntas frecuentes</h2>
+  <div style="margin-top:20px">
+    <details><summary>¿Cuánto cuesta un lote?</summary><p>El precio de lista es US$ 300 por m². Los lotes disponibles van de US$ 135,009 (450.03 m²) a US$ 195,816 (652.72 m²).</p></details>
+    <details><summary>¿Puedo pagar con crédito bancario?</summary><p>Escríbenos con el lote que te interesa y revisamos contigo la forma de pago y los documentos que pedirá tu banco.</p></details>
+    <details><summary>¿Qué servicios tiene el condominio?</summary><p>Hoy cuenta con vías asfaltadas, postes de red eléctrica y arborización en las calles. En la visita te detallamos el estado de cada servicio y las conexiones.</p></details>
+    <details><summary>¿Cómo verifico que el lote está en regla?</summary><p>Cada lote tiene partida propia en SUNARP. Te enviamos la copia literal actualizada para que tú o tu abogado revisen titularidad y cargas antes de separar.</p></details>
+    <details><summary>¿Cómo separo un lote?</summary><p>Agenda la visita, elige tu lote y te explicamos el proceso de separación y firma.</p></details>
+  </div>
+</div></section>
+
+<style>
+footer{background:#111110;color:#bdb6aa;padding:clamp(36px,5vw,56px) max(5vw,16px) 100px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+footer .by{font-size:13px;color:#8f887c;margin:0 0 10px}
+footer .sg{display:block;width:min(220px,60vw);height:auto}
+footer .tag{color:#e9e3d8;font-size:16px;margin:14px 0 0;max-width:38ch}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;justify-self:end;text-align:right}
+footer a{color:#e9e3d8}
+footer .legal{grid-column:1/-1;border-top:1px solid #2a2926;padding-top:18px;font-size:12px;color:#7d776c}
+@media(max-width:700px){footer .wrap{grid-template-columns:minmax(0,1fr)}footer ul{justify-self:start;text-align:left}}
+.float{position:fixed;right:18px;bottom:18px;z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+</style>
+<footer><div class="wrap">
+  <div>
+    <p class="by">Estrategia, diseño y comercialización</p>
+    <a href="https://suggestion.pe" rel="noopener" aria-label="Suggestion"><img class="sg" src="img/sugg-w.png" alt="Suggestion" width="600" height="101"></a>
+    <p class="tag">Marketing inmobiliario que convierte visitas en ventas. Ica, Perú.</p>
+  </div>
+  <ul>
+    <li>WhatsApp: <a class="js-wa" href="#contacto">+51 920 010 308</a></li>
+    <li>hola@suggestion.pe</li>
+    <li><a href="https://suggestion.pe" rel="noopener">suggestion.pe</a></li>
+  </ul>
+  <p class="legal">Alto Prado Condominium · Residencial La Angostura, Ica, Perú. Precios en dólares americanos, referenciales y sujetos a disponibilidad. Áreas según partida registral y plano de la Mz. H. © 2026 Suggestion S.A.C.</p>
+</div></footer>
+<a class="btn wa float js-wa" href="#contacto" aria-label="Escríbenos por WhatsApp">WhatsApp</a>
+
+<script>
+{
+const WA='51920010308', PRICE=300;
+const LOTS=[
+ {id:'H-05',m2:652.72,x:68.2,y:62.9,note:'El más amplio de la manzana'},
+ {id:'H-09',m2:451.64,x:87.8,y:16.5,note:'Esquina en la parte alta'},
+ {id:'H-11',m2:450.03,x:73.6,y:24.7,note:'Frente a vía interna'},
+ {id:'H-18',m2:518.72,x:13.5,y:81.2,note:'Esquina con servidumbre de paso'}
+];
+const usd=n=>'US$ '+Math.round(n).toLocaleString('en-US');
+const m2=n=>n.toLocaleString('en-US',{minimumFractionDigits:2})+' m²';
+const fmtNum=WA.slice(2).replace(/(\d{3})(\d{3})(\d{3})/,'$1 $2 $3');
+document.getElementById('numtxt').textContent='+51 '+fmtNum;
+const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const base='Hola, quiero información de los lotes de Alto Prado Condominium (La Angostura, Ica).';
+document.querySelectorAll('.js-wa').forEach(a=>{a.href=waLink(base);a.rel='noopener'});
+
+const cards=document.getElementById('cards'),plan=document.getElementById('plan'),sel=document.getElementById('sel'),flot=document.getElementById('flot');
+cards.innerHTML=LOTS.map(l=>`<button class="lot" data-id="${l.id}" aria-pressed="false"><span class="id">${l.id}</span><span class="m2">${m2(l.m2)}</span><span class="usd">${usd(l.m2*PRICE)}</span><span class="note">${l.note}</span></button>`).join('');
+plan.insertAdjacentHTML('beforeend',LOTS.map(l=>`<button class="pin" data-id="${l.id}" style="left:${l.x}%;top:${l.y}%" aria-pressed="false" aria-label="Lote ${l.id}">${l.id.slice(2)}</button>`).join(''));
+flot.innerHTML=LOTS.map(l=>`<option value="${l.id}">${l.id} · ${m2(l.m2)} · ${usd(l.m2*PRICE)}</option>`).join('')+'<option value="">Aún no sé</option>';
+
+function pick(id){
+  const l=LOTS.find(x=>x.id===id);if(!l)return;
+  document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.id===id));
+  flot.value=id;
+  sel.innerHTML=`<p>Lote <b>${l.id}</b> · ${m2(l.m2)} × US$ ${PRICE} = <b>${usd(l.m2*PRICE)}</b></p><a class="btn wa" href="${waLink(base+' Me interesa el lote '+l.id+' ('+m2(l.m2)+'). ¿Podemos agendar una visita?')}" rel="noopener">Quiero visitar el ${l.id}</a>`;
+  updSend();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.lot,.pin');if(b)pick(b.dataset.id)});
+
+const gal=document.getElementById('gal');
+const alts=['Vista aérea del condominio y La Angostura','Ingreso con vía asfaltada y vista a Ica','Vista aérea de las calles del condominio','Vía con postes eléctricos y vista a las dunas','Calle del condominio hacia la campiña','Vista de La Angostura desde la loma','Panorámica aérea de Ica desde Alto Prado','Calle interna con arborización'];
+gal.innerHTML=alts.map((a,i)=>`<img src="img/f${i+1}.jpg" alt="${a}" loading="lazy" width="1400" height="788">`).join('');
+const step=d=>{const w=gal.firstElementChild.getBoundingClientRect().width+14;gal.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+const send=document.getElementById('send'),fn=document.getElementById('fn'),fpay=document.getElementById('fpay'),fwhen=document.getElementById('fwhen');
+function updSend(){
+  const name=fn.value.trim(),lot=flot.value;
+  const t=`Hola, soy ${name||'(nombre)'}. Me interesan los lotes de Alto Prado Condominium.`+
+    `\nLote: ${lot||'aún no decido'}\nForma de pago: ${fpay.value}\nVisita: ${fwhen.value}`;
+  send.href=waLink(t);
+}
+[fn,flot,fpay,fwhen].forEach(el=>el.addEventListener('input',updSend));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+pick('H-05');
+
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const conn=navigator.connection, saver=conn&&(conn.saveData||/2g/.test(conn.effectiveType||''));
+if(!still&&!saver){
+  const hv=document.getElementById('herov');
+  hv.src=innerWidth<760?'vid/hero-m.mp4':'vid/hero.mp4';
+  hv.play().catch(()=>{});
+  const vids=[...document.querySelectorAll('.lazyv')];
+  const io=new IntersectionObserver(es=>es.forEach(e=>{
+    const v=e.target;
+    if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause();
+  }),{threshold:.35});
+  vids.forEach(v=>io.observe(v));
+}
+}
+</script>
+</body>
+</html>
